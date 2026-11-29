@@ -141,10 +141,6 @@ def classify(ts, vs):
     base0 = med(bwin)
     mad0 = mad(bwin, base0)
     end_level = med(cy[-third:])
-    mid_level = med(cy[third:2 * third])
-
-    def seg_med(a, b):
-        return med(cy[a:b])
 
     # --- 4a. spike scan (a spike can occupy a minority of the post
     # segment, so a post-median scan is blind to it): an elevated
